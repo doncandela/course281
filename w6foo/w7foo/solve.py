@@ -8,6 +8,7 @@ v = np.array((-4,3,9,7))
 print(dd)
 w,x,y,z = linalg.inv(dd)@v
 print(w,x,y,z)
+print()
 
 # better
 w,x,y,z = linalg.solve(dd,v)
